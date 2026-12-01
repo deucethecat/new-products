@@ -1,5 +1,36 @@
 {
-  "generated_at": "2026-11-29T21:08:00.683082+00:00",
-  "count": 0,
-  "launches": []
+  "generated_at": "2026-12-01T03:31:30.895578+00:00",
+  "count": 3,
+  "launches": [
+    {
+      "company": "Xbox",
+      "title": "Season 2: Legacy Brings 20 Years of Gears to Gears of War: E-Day",
+      "summary": "Twenty years ago, Gears of War introduced players to Marcus Fenix and Dominic Santiago on XBOX 360. What nobody could have predicted then was how many friendships would form in mul\u2026",
+      "url": "https://news.xbox.com/en-us/2026/11/30/season-2-legacy-gears-of-war-e-day-xbox/",
+      "date": "Nov 30",
+      "year": "2026",
+      "timestamp": "2026-11-30T17:30:00+00:00",
+      "category": "Video Games"
+    },
+    {
+      "company": "PlayStation",
+      "title": "Where Winds Meet\u2019s Jiangnan expansion launches Dec 25",
+      "summary": "Hello, PlayStation players! Today, we\u2019re thrilled to share a first look at Jiangnan, the largest expansion for Where Winds Meet since launch. Opening its gates on December 25 with \u2026",
+      "url": "https://blog.playstation.com/2026/11/30/where-winds-meets-jiangnan-expansion-launches-dec-25/",
+      "date": "Nov 30",
+      "year": "2026",
+      "timestamp": "2026-11-30T15:00:58+00:00",
+      "category": "Video Games"
+    },
+    {
+      "company": "Google",
+      "title": "We're rolling out a new model training control for Search Services History.",
+      "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
+      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "date": "Nov 30",
+      "year": "2026",
+      "timestamp": "2026-11-30T15:00:00+00:00",
+      "category": "AI / Models"
+    }
+  ]
 }
