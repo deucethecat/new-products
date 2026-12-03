@@ -1,7 +1,57 @@
 {
-  "generated_at": "2026-12-02T11:33:24.086037+00:00",
-  "count": 13,
+  "generated_at": "2026-12-03T15:34:46.691119+00:00",
+  "count": 18,
   "launches": [
+    {
+      "company": "Meta",
+      "title": "Meet Muse Charm, the First Device Made Just for Your Muse",
+      "summary": "Muse Charm, the first physical device that helps you talk to your Muse, is now available for purchase through Muse or at Meta Lab stores. The post Meet Muse Charm, the First Device\u2026",
+      "url": "https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/",
+      "date": "Dec 03",
+      "year": "2026",
+      "timestamp": "2026-12-03T14:00:27+00:00",
+      "category": "Consumer Hardware"
+    },
+    {
+      "company": "Amazon",
+      "title": "Amazon and Blue Origin sign 120-launch contract to deploy more than 5,000 next-generation Leo satellites",
+      "summary": "The deal more than doubles Amazon's launch capacity, with dedicated infrastructure to help Amazon Leo deploy satellites faster.",
+      "url": "https://www.aboutamazon.com/news/amazon-leo/amazon-leo-blue-origin-launch-deal?utm_source=rss",
+      "date": "Dec 03",
+      "year": "2026",
+      "timestamp": "2026-12-03T10:31:03+00:00",
+      "category": "Other"
+    },
+    {
+      "company": "Samsung",
+      "title": "[Invitation] Samsung Electronics To Unveil Wide Range of New Products for 2027 at \u2018The First Look\u2019",
+      "summary": "Samsung Electronics will host \u201cThe First Look\u201d ahead of CES\u00ae 2027, the world\u2019s largest consumer electronics and IT trade show, to unveil a new vision for its Device eXperience (DX)\u2026",
+      "url": "https://news.samsung.com/global/invitation-samsung-electronics-to-unveil-wide-range-of-new-products-for-2027-at-the-first-look",
+      "date": "Dec 03",
+      "year": "2026",
+      "timestamp": "2026-12-03T08:00:00+00:00",
+      "category": "Consumer Hardware"
+    },
+    {
+      "company": "Xbox",
+      "title": "State of Decay 3 is Coming to XBOX PC Game Preview on March 2, 2027",
+      "summary": "The Plague War is coming! Players on XBOX PC Game Preview will be getting the chance to grow their community when State of Decay 3 launches into Early Access on March 2, 2027. Stat\u2026",
+      "url": "https://news.xbox.com/en-us/2026/12/02/state-of-decay-3-xbox-pc-game-preview-march-2-2027/",
+      "date": "Dec 02",
+      "year": "2026",
+      "timestamp": "2026-12-02T20:00:00+00:00",
+      "category": "Video Games"
+    },
+    {
+      "company": "Xbox",
+      "title": "The Outer Worlds 2 Side Effects Guaranteed Expansion is Available Today",
+      "summary": "The post The Outer Worlds 2 Side Effects Guaranteed Expansion is Available Today appeared first on XBOX Wire.",
+      "url": "https://outerworlds2.obsidian.net/news/the-outer-worlds-2-side-effects-guaranteed-available-today#new_tab",
+      "date": "Dec 02",
+      "year": "2026",
+      "timestamp": "2026-12-02T19:30:00+00:00",
+      "category": "Video Games"
+    },
     {
       "company": "Samsung",
       "title": "Samsung Electronics Launches Newsrooms in Denmark and Finland",
@@ -11,6 +61,26 @@
       "year": "2026",
       "timestamp": "2026-12-02T17:00:00+00:00",
       "category": "Other"
+    },
+    {
+      "company": "Google",
+      "title": "We\u2019re announcing new energy, infrastructure, and community investments in Columbia County, Georgia.",
+      "summary": "Google is investing $17 billion in a new Georgia data center campus. See how this project creates thousands of jobs and funds local energy programs.",
+      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/columbia-county-georgia/",
+      "date": "Dec 02",
+      "year": "2026",
+      "timestamp": "2026-12-02T16:00:00+00:00",
+      "category": "Other"
+    },
+    {
+      "company": "OpenAI",
+      "title": "Bringing dots to more people in ChatGPT",
+      "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "date": "Dec 02",
+      "year": "2026",
+      "timestamp": "2026-12-02T00:00:00+00:00",
+      "category": "AI / Models"
     },
     {
       "company": "Amazon",
@@ -41,16 +111,6 @@
       "year": "2026",
       "timestamp": "2026-12-01T17:00:00+00:00",
       "category": "Other"
-    },
-    {
-      "company": "Xbox",
-      "title": "Coming to XBOX Game Pass: There Are No Ghosts at the Grand, Schedule I, Doki Doki Literature Club Plus!, and More",
-      "summary": "While we\u2019re wrapping up our final Coming Soon announce for 2026 (we&#8217;ll be back in January, promise), we still have some more games to make their way to your soon-to-be-played\u2026",
-      "url": "https://news.xbox.com/en-us/2026/12/01/xbox-game-pass-december-2026-wave-1/",
-      "date": "Dec 01",
-      "year": "2026",
-      "timestamp": "2026-12-01T17:00:00+00:00",
-      "category": "Video Games"
     },
     {
       "company": "PlayStation",
@@ -111,16 +171,6 @@
       "year": "2026",
       "timestamp": "2026-12-01T10:00:04+00:00",
       "category": "AI / Models"
-    },
-    {
-      "company": "Xbox",
-      "title": "Season 2: Legacy Brings 20 Years of Gears to Gears of War: E-Day",
-      "summary": "Twenty years ago, Gears of War introduced players to Marcus Fenix and Dominic Santiago on XBOX 360. What nobody could have predicted then was how many friendships would form in mul\u2026",
-      "url": "https://news.xbox.com/en-us/2026/11/30/season-2-legacy-gears-of-war-e-day-xbox/",
-      "date": "Nov 30",
-      "year": "2026",
-      "timestamp": "2026-11-30T17:30:00+00:00",
-      "category": "Video Games"
     },
     {
       "company": "Google",
