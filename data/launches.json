@@ -1,7 +1,27 @@
 {
-  "generated_at": "2026-12-03T15:34:46.691119+00:00",
-  "count": 18,
+  "generated_at": "2026-12-04T21:21:10.757187+00:00",
+  "count": 14,
   "launches": [
+    {
+      "company": "Xbox",
+      "title": "Invincible VS: Get an Exclusive, Behind-the-Scenes Look at Agent Spider Ahead of His December 8 Debut",
+      "summary": "Get ready to swing into action! Invincible VS Season 3 arrives December 8, bringing new content, challenges and its newest playable fighter, Agent Spider. The interdimensional supe\u2026",
+      "url": "https://news.xbox.com/en-us/2026/12/04/invincible-vs-agent-spider/",
+      "date": "Dec 04",
+      "year": "2026",
+      "timestamp": "2026-12-04T20:30:00+00:00",
+      "category": "AI / Models"
+    },
+    {
+      "company": "Xbox",
+      "title": "Beneath the Misty Canals: Where Winds Meet\u2019s Biggest Expansion Jiangnan Arrives December 25",
+      "summary": "Launching in Where Winds Meet globally for free on December 25 (UTC), the Jiangnan expansion isn\u2019t just another region on the map. Beneath drifting mist and lantern-lit bridges, it\u2026",
+      "url": "https://news.xbox.com/en-us/2026/12/04/where-winds-meets-biggest-expansion-jiangnan-arrives-december-25/",
+      "date": "Dec 04",
+      "year": "2026",
+      "timestamp": "2026-12-04T16:00:00+00:00",
+      "category": "Other"
+    },
     {
       "company": "Meta",
       "title": "Meet Muse Charm, the First Device Made Just for Your Muse",
@@ -83,16 +103,6 @@
       "category": "AI / Models"
     },
     {
-      "company": "Amazon",
-      "title": "Amazon launches Discovery Labs to find new materials faster",
-      "summary": "The new scientific initiative will help Amazon find better coolants, lower-emission fuels, and recyclable packaging, and give other companies a way to speed up their own research.",
-      "url": "https://www.aboutamazon.com/news/aws/amazon-discovery-labs-ai-robotics-materials-research?utm_source=rss",
-      "date": "Dec 01",
-      "year": "2026",
-      "timestamp": "2026-12-01T22:29:41+00:00",
-      "category": "Other"
-    },
-    {
       "company": "Nvidia",
       "title": "NVIDIA\u2019s Ian Buck: America\u2019s SI Infrastructure Is Being Built at Home, and Headed to Orbit",
       "summary": "NVIDIA will send its Vera Rubin supercomputer into orbit next year, NVIDIA\u2019s Ian Buck said Tuesday at GTC Washington, D.C. Buck unveiled NVIDIA Kyber Galaxy, a full Vera Rubin NVL7\u2026",
@@ -113,26 +123,6 @@
       "category": "Other"
     },
     {
-      "company": "PlayStation",
-      "title": "RuneScape: Dragonwilds\u2019 Timeless Treasures Collector\u2019s Pack, 1.1 Update launch Dec 8",
-      "summary": "As we close out the year celebrating 25 years of the RuneScape franchise, and the first RuneScape game on PlayStation, we\u2019re looking back at our heritage and paying homage to class\u2026",
-      "url": "https://blog.playstation.com/2026/12/01/runescape-dragonwilds-timeless-treasures-collectors-pack-1-1-update-launch-dec-8/",
-      "date": "Dec 01",
-      "year": "2026",
-      "timestamp": "2026-12-01T15:30:47+00:00",
-      "category": "Video Games"
-    },
-    {
-      "company": "PlayStation",
-      "title": "Action RPG Second Stone announced for PS5",
-      "summary": "I\u2019m Anton S\u00f6derberg, PR &#38; Marketing Lead at Skyward Entertainment. We\u2019re working on a vibrant, exploration-heavy Action RPG called Second Stone, and we\u2019re pumped to announce ou\u2026",
-      "url": "https://blog.playstation.com/2026/12/01/action-rpg-second-stone-announced-for-ps5/",
-      "date": "Dec 01",
-      "year": "2026",
-      "timestamp": "2026-12-01T15:15:59+00:00",
-      "category": "Other"
-    },
-    {
       "company": "Meta",
       "title": "New Ways to Find, Start, and Join Communities on Threads",
       "summary": "We\u2019re launching new ways to find, start, and join communities on Threads, making it easier to find your people. The post New Ways to Find, Start, and Join Communities on Threads ap\u2026",
@@ -143,26 +133,6 @@
       "category": "Other"
     },
     {
-      "company": "PlayStation",
-      "title": "Helldivers 2 announces new Essential Warbond, Helldrivers, out Dec 8",
-      "summary": "Helldivers, this Warbond looks a little different than you have seen before. We wanted to explore a highly focused, compact, just-as-bombastic selection of weapons, armor, and item\u2026",
-      "url": "https://blog.playstation.com/2026/12/01/helldivers-2-announces-new-essential-warbond-helldrivers-out-dec-8/",
-      "date": "Dec 01",
-      "year": "2026",
-      "timestamp": "2026-12-01T14:00:13+00:00",
-      "category": "Other"
-    },
-    {
-      "company": "PlayStation",
-      "title": "PlayStation Blog Game of the Year Awards 2026: nominees announced, voting polls open",
-      "summary": "It\u2019s been a year filled with excellent games. Long-awaited sequels, new blockbusters, must-play indies and more. To celebrate those releases, and the talent behind them, we\u2019re anno\u2026",
-      "url": "https://blog.playstation.com/2026/12/01/playstation-blog-game-of-the-year-awards-2026-nominees-announced-voting-polls-open/",
-      "date": "Dec 01",
-      "year": "2026",
-      "timestamp": "2026-12-01T13:00:04+00:00",
-      "category": "Video Games"
-    },
-    {
       "company": "Nvidia",
       "title": "NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks",
       "summary": "NVIDIA is introducing Model Risk Bench, a suite that builds on joint risk-management and evaluation work with Microsoft and contributions from the broader ecosystem, helping develo\u2026",
@@ -170,16 +140,6 @@
       "date": "Dec 01",
       "year": "2026",
       "timestamp": "2026-12-01T10:00:04+00:00",
-      "category": "AI / Models"
-    },
-    {
-      "company": "Google",
-      "title": "We're rolling out a new model training control for Search Services History.",
-      "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
-      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
-      "date": "Nov 30",
-      "year": "2026",
-      "timestamp": "2026-11-30T15:00:00+00:00",
       "category": "AI / Models"
     }
   ]
