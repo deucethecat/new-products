@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04T21:21:10.757187+00:00",
-  "count": 14,
+  "generated_at": "2026-12-05T21:07:10.972088+00:00",
+  "count": 10,
   "launches": [
     {
       "company": "Xbox",
@@ -63,16 +63,6 @@
       "category": "Video Games"
     },
     {
-      "company": "Xbox",
-      "title": "The Outer Worlds 2 Side Effects Guaranteed Expansion is Available Today",
-      "summary": "The post The Outer Worlds 2 Side Effects Guaranteed Expansion is Available Today appeared first on XBOX Wire.",
-      "url": "https://outerworlds2.obsidian.net/news/the-outer-worlds-2-side-effects-guaranteed-available-today#new_tab",
-      "date": "Dec 02",
-      "year": "2026",
-      "timestamp": "2026-12-02T19:30:00+00:00",
-      "category": "Video Games"
-    },
-    {
       "company": "Samsung",
       "title": "Samsung Electronics Launches Newsrooms in Denmark and Finland",
       "summary": "Samsung Electronics today announced the launch of Samsung Newsroom Denmark and Samsung Newsroom Finland to serve as the official news sources of the company for media and consumers\u2026",
@@ -111,36 +101,6 @@
       "year": "2026",
       "timestamp": "2026-12-01T22:12:59+00:00",
       "category": "Home & Appliances"
-    },
-    {
-      "company": "Google",
-      "title": "4 artists debut works from our first Dataland residency",
-      "summary": "Four artists debut new artworks in \"Plus Ultra\" at DATALAND, created through an AI residency with Google Arts & Culture.",
-      "url": "https://blog.google/company-news/outreach-and-initiatives/arts-culture/dataland-ai-artist-residency-plus-ultra/",
-      "date": "Dec 01",
-      "year": "2026",
-      "timestamp": "2026-12-01T17:00:00+00:00",
-      "category": "Other"
-    },
-    {
-      "company": "Meta",
-      "title": "New Ways to Find, Start, and Join Communities on Threads",
-      "summary": "We\u2019re launching new ways to find, start, and join communities on Threads, making it easier to find your people. The post New Ways to Find, Start, and Join Communities on Threads ap\u2026",
-      "url": "https://about.fb.com/news/2026/12/new-ways-to-find-start-and-join-communities-on-threads/",
-      "date": "Dec 01",
-      "year": "2026",
-      "timestamp": "2026-12-01T15:00:37+00:00",
-      "category": "Other"
-    },
-    {
-      "company": "Nvidia",
-      "title": "NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks",
-      "summary": "NVIDIA is introducing Model Risk Bench, a suite that builds on joint risk-management and evaluation work with Microsoft and contributions from the broader ecosystem, helping develo\u2026",
-      "url": "https://blogs.nvidia.com/blog/open-model-risk-management-framework/",
-      "date": "Dec 01",
-      "year": "2026",
-      "timestamp": "2026-12-01T10:00:04+00:00",
-      "category": "AI / Models"
     }
   ]
 }
