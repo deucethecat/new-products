@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05T21:07:10.972088+00:00",
-  "count": 10,
+  "generated_at": "2026-12-06T21:03:36.949333+00:00",
+  "count": 5,
   "launches": [
     {
       "company": "Xbox",
@@ -51,56 +51,6 @@
       "year": "2026",
       "timestamp": "2026-12-03T08:00:00+00:00",
       "category": "Consumer Hardware"
-    },
-    {
-      "company": "Xbox",
-      "title": "State of Decay 3 is Coming to XBOX PC Game Preview on March 2, 2027",
-      "summary": "The Plague War is coming! Players on XBOX PC Game Preview will be getting the chance to grow their community when State of Decay 3 launches into Early Access on March 2, 2027. Stat\u2026",
-      "url": "https://news.xbox.com/en-us/2026/12/02/state-of-decay-3-xbox-pc-game-preview-march-2-2027/",
-      "date": "Dec 02",
-      "year": "2026",
-      "timestamp": "2026-12-02T20:00:00+00:00",
-      "category": "Video Games"
-    },
-    {
-      "company": "Samsung",
-      "title": "Samsung Electronics Launches Newsrooms in Denmark and Finland",
-      "summary": "Samsung Electronics today announced the launch of Samsung Newsroom Denmark and Samsung Newsroom Finland to serve as the official news sources of the company for media and consumers\u2026",
-      "url": "https://news.samsung.com/global/samsung-electronics-launches-newsrooms-in-denmark-and-finland",
-      "date": "Dec 02",
-      "year": "2026",
-      "timestamp": "2026-12-02T17:00:00+00:00",
-      "category": "Other"
-    },
-    {
-      "company": "Google",
-      "title": "We\u2019re announcing new energy, infrastructure, and community investments in Columbia County, Georgia.",
-      "summary": "Google is investing $17 billion in a new Georgia data center campus. See how this project creates thousands of jobs and funds local energy programs.",
-      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/columbia-county-georgia/",
-      "date": "Dec 02",
-      "year": "2026",
-      "timestamp": "2026-12-02T16:00:00+00:00",
-      "category": "Other"
-    },
-    {
-      "company": "OpenAI",
-      "title": "Bringing dots to more people in ChatGPT",
-      "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
-      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-      "date": "Dec 02",
-      "year": "2026",
-      "timestamp": "2026-12-02T00:00:00+00:00",
-      "category": "AI / Models"
-    },
-    {
-      "company": "Nvidia",
-      "title": "NVIDIA\u2019s Ian Buck: America\u2019s SI Infrastructure Is Being Built at Home, and Headed to Orbit",
-      "summary": "NVIDIA will send its Vera Rubin supercomputer into orbit next year, NVIDIA\u2019s Ian Buck said Tuesday at GTC Washington, D.C. Buck unveiled NVIDIA Kyber Galaxy, a full Vera Rubin NVL7\u2026",
-      "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
-      "date": "Dec 01",
-      "year": "2026",
-      "timestamp": "2026-12-01T22:12:59+00:00",
-      "category": "Home & Appliances"
     }
   ]
 }
