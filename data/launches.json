@@ -1,7 +1,87 @@
 {
-  "generated_at": "2026-12-08T02:45:48.322909+00:00",
-  "count": 6,
+  "generated_at": "2026-12-08T23:54:07.601005+00:00",
+  "count": 12,
   "launches": [
+    {
+      "company": "Xbox",
+      "title": "Dyson Spheres and Magnetism in The Planet Crafter: Magnetaris DLC \u2013 Out Today",
+      "summary": "Build a Dyson Sphere to Tame a Magnetic Planet A New Planet for Terraformers Magnetaris is the first planet where the atmosphere isn&#8217;t a terraformer&#8217;s biggest problem. \u2026",
+      "url": "https://news.xbox.com/en-us/2026/12/08/dyson-spheres-and-magnetism-in-the-planet-crafter-magnetaris/",
+      "date": "Dec 08",
+      "year": "2026",
+      "timestamp": "2026-12-08T21:00:00+00:00",
+      "category": "Video Games"
+    },
+    {
+      "company": "Xbox",
+      "title": "Phasmophobia Launches 42 Edgefield Road Rework, Customizations and More",
+      "summary": "Over the last six years, Phasmophobia has grown into an experience shared by millions of Ghost Hunters around the world. At Kinetic Games, we&#8217;ve always wanted it to be a game\u2026",
+      "url": "https://news.xbox.com/en-us/2026/12/08/phasmophobia-launches-42-edgefield-road-rework/",
+      "date": "Dec 08",
+      "year": "2026",
+      "timestamp": "2026-12-08T20:00:00+00:00",
+      "category": "Gaming"
+    },
+    {
+      "company": "PlayStation",
+      "title": "Payday: Aces High brings action-filled heists to PS VR2 in 2027",
+      "summary": "Hey there PS VR2 players, we are happy to announce that our hit VR title Payday: Aces High is coming to PS VR2 in early 2027! In this solo and co-op game, you get to put on the mas\u2026",
+      "url": "https://blog.playstation.com/2026/12/08/payday-aces-high-brings-action-filled-heists-to-ps-vr2-in-2027/",
+      "date": "Dec 08",
+      "year": "2026",
+      "timestamp": "2026-12-08T19:54:06+00:00",
+      "category": "Gaming"
+    },
+    {
+      "company": "Xbox",
+      "title": "Play Grand Theft Auto VI on Your Samsung Smart TV \u2013 No Console Required",
+      "summary": "Today, for the first time, you can play Grand Theft Auto VI, the highest-selling game at launch in XBOX history, without a console on a Samsung Smart TV through XBOX Cloud Gaming. \u2026",
+      "url": "https://news.xbox.com/en-us/2026/12/08/grand-theft-auto-6-xbox-cloud-samsung-tvs-gta/",
+      "date": "Dec 08",
+      "year": "2026",
+      "timestamp": "2026-12-08T18:00:00+00:00",
+      "category": "Video Games"
+    },
+    {
+      "company": "Google",
+      "title": "Introducing Nano Banana 3 and a fresh new image experience in Gemini",
+      "summary": "Announcing Nano Banana 3 in the Gemini app, bringing style packs and precision editing controls to your visual workflows.",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
+      "date": "Dec 08",
+      "year": "2026",
+      "timestamp": "2026-12-08T17:00:00+00:00",
+      "category": "AI / Models"
+    },
+    {
+      "company": "PlayStation",
+      "title": "Relive your year of gaming with PlayStation Wrap-Up 2026, available starting this week",
+      "summary": "What a year for video games! 2026 has been packed with awesome releases like Marvel\u2019s Wolverine, Saros, MARVEL T\u014dkon: Fighting Souls, Resident Evil Requiem, Control Resonant, and o\u2026",
+      "url": "https://blog.playstation.com/2026/12/08/relive-your-year-of-gaming-with-playstation-wrap-up-2026-available-starting-this-week/",
+      "date": "Dec 08",
+      "year": "2026",
+      "timestamp": "2026-12-08T16:00:04+00:00",
+      "category": "Video Games"
+    },
+    {
+      "company": "PlayStation",
+      "title": "Announcing Nickelodeon Cozy Adventures, coming to PS5 Spring 2027",
+      "summary": "Have you ever wanted to hang out with Nickelodeon characters from iconic franchises including SpongeBob, Avatar the Last Airbender, TMNT, and Garfield? Well, that\u2019s what Nickelodeo\u2026",
+      "url": "https://blog.playstation.com/2026/12/08/announcing-nickelodeon-cozy-adventures-coming-to-ps5-spring-2027/",
+      "date": "Dec 08",
+      "year": "2026",
+      "timestamp": "2026-12-08T13:30:15+00:00",
+      "category": "Other"
+    },
+    {
+      "company": "Meta",
+      "title": "WhatsApp Launches Scam Alert; Strengthens Collaboration With SEBI To Drive Awareness On Investment Scams In India",
+      "summary": "The Securities and Exchange Board of India (SEBI) and WhatsApp have reinforced their ongoing collaboration to combat frauds and scams, with a continued focus on investor awareness \u2026",
+      "url": "https://about.fb.com/news/2026/12/whatsapp-launches-scam-alert-strengthens-collaboration-with-sebi-to-drive-awareness-on-investment-scams-in-india/",
+      "date": "Dec 08",
+      "year": "2026",
+      "timestamp": "2026-12-08T12:35:10+00:00",
+      "category": "Other"
+    },
     {
       "company": "PlayStation",
       "title": "Ananta launches on PS5 January 15, 2027, new gameplay revealed",
@@ -41,26 +121,6 @@
       "year": "2026",
       "timestamp": "2026-12-07T14:00:55+00:00",
       "category": "AI / Models"
-    },
-    {
-      "company": "Xbox",
-      "title": "Invincible VS: Get an Exclusive, Behind-the-Scenes Look at Agent Spider Ahead of His December 8 Debut",
-      "summary": "Get ready to swing into action! Invincible VS Season 3 arrives December 8, bringing new content, challenges and its newest playable fighter, Agent Spider. The interdimensional supe\u2026",
-      "url": "https://news.xbox.com/en-us/2026/12/04/invincible-vs-agent-spider/",
-      "date": "Dec 04",
-      "year": "2026",
-      "timestamp": "2026-12-04T20:30:00+00:00",
-      "category": "AI / Models"
-    },
-    {
-      "company": "Xbox",
-      "title": "Beneath the Misty Canals: Where Winds Meet\u2019s Biggest Expansion Jiangnan Arrives December 25",
-      "summary": "Launching globally for free on December 25 (UTC), the Jiangnan expansion isn\u2019t just another region on the map. Beneath drifting mist and lantern-lit bridges, it looks like a painte\u2026",
-      "url": "https://news.xbox.com/en-us/2026/12/04/where-winds-meets-biggest-expansion-jiangnan-arrives-december-25/",
-      "date": "Dec 04",
-      "year": "2026",
-      "timestamp": "2026-12-04T16:00:00+00:00",
-      "category": "Other"
     }
   ]
 }
