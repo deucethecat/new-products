@@ -1,7 +1,47 @@
 {
-  "generated_at": "2026-12-06T21:03:36.949333+00:00",
-  "count": 5,
+  "generated_at": "2026-12-08T02:45:48.322909+00:00",
+  "count": 6,
   "launches": [
+    {
+      "company": "PlayStation",
+      "title": "Ananta launches on PS5 January 15, 2027, new gameplay revealed",
+      "summary": "The urban open-world RPG Ananta launches on PlayStation 5 January 15, 2027. Today, we&#8217;re excited to share a brand-new gameplay trailer highlighting Ananta\u2019s single-player exp\u2026",
+      "url": "https://blog.playstation.com/2026/12/07/ananta-launches-on-ps5-january-15-2027-new-gameplay-revealed/",
+      "date": "Dec 08",
+      "year": "2026",
+      "timestamp": "2026-12-08T02:00:33+00:00",
+      "category": "Video Games"
+    },
+    {
+      "company": "Xbox",
+      "title": "Blizzard Announces BlizzCon 2028",
+      "summary": "The post Blizzard Announces BlizzCon 2028 appeared first on XBOX Wire.",
+      "url": "https://news.xbox.com/en-us/2026/12/07/blizzard-announces-blizzcon-2028/",
+      "date": "Dec 07",
+      "year": "2026",
+      "timestamp": "2026-12-07T18:30:00+00:00",
+      "category": "Video Games"
+    },
+    {
+      "company": "Google",
+      "title": "Join Google and Kaggle\u2019s new AI Evaluation Intensive",
+      "summary": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "date": "Dec 07",
+      "year": "2026",
+      "timestamp": "2026-12-07T18:00:00+00:00",
+      "category": "Other"
+    },
+    {
+      "company": "Meta",
+      "title": "Meet Muse: Your Personal AI Agent, Now in the EU",
+      "summary": "From booking a ski weekend in the French Alps to finding the fashion from your saved Reels in Milan, or sourcing handmade gifts at Berlin\u2019s Christmas markets to suit the people on \u2026",
+      "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+      "date": "Dec 07",
+      "year": "2026",
+      "timestamp": "2026-12-07T14:00:55+00:00",
+      "category": "AI / Models"
+    },
     {
       "company": "Xbox",
       "title": "Invincible VS: Get an Exclusive, Behind-the-Scenes Look at Agent Spider Ahead of His December 8 Debut",
@@ -15,42 +55,12 @@
     {
       "company": "Xbox",
       "title": "Beneath the Misty Canals: Where Winds Meet\u2019s Biggest Expansion Jiangnan Arrives December 25",
-      "summary": "Launching in Where Winds Meet globally for free on December 25 (UTC), the Jiangnan expansion isn\u2019t just another region on the map. Beneath drifting mist and lantern-lit bridges, it\u2026",
+      "summary": "Launching globally for free on December 25 (UTC), the Jiangnan expansion isn\u2019t just another region on the map. Beneath drifting mist and lantern-lit bridges, it looks like a painte\u2026",
       "url": "https://news.xbox.com/en-us/2026/12/04/where-winds-meets-biggest-expansion-jiangnan-arrives-december-25/",
       "date": "Dec 04",
       "year": "2026",
       "timestamp": "2026-12-04T16:00:00+00:00",
       "category": "Other"
-    },
-    {
-      "company": "Meta",
-      "title": "Meet Muse Charm, the First Device Made Just for Your Muse",
-      "summary": "Muse Charm, the first physical device that helps you talk to your Muse, is now available for purchase through Muse or at Meta Lab stores. The post Meet Muse Charm, the First Device\u2026",
-      "url": "https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/",
-      "date": "Dec 03",
-      "year": "2026",
-      "timestamp": "2026-12-03T14:00:27+00:00",
-      "category": "Consumer Hardware"
-    },
-    {
-      "company": "Amazon",
-      "title": "Amazon and Blue Origin sign 120-launch contract to deploy more than 5,000 next-generation Leo satellites",
-      "summary": "The deal more than doubles Amazon's launch capacity, with dedicated infrastructure to help Amazon Leo deploy satellites faster.",
-      "url": "https://www.aboutamazon.com/news/amazon-leo/amazon-leo-blue-origin-launch-deal?utm_source=rss",
-      "date": "Dec 03",
-      "year": "2026",
-      "timestamp": "2026-12-03T10:31:03+00:00",
-      "category": "Other"
-    },
-    {
-      "company": "Samsung",
-      "title": "[Invitation] Samsung Electronics To Unveil Wide Range of New Products for 2027 at \u2018The First Look\u2019",
-      "summary": "Samsung Electronics will host \u201cThe First Look\u201d ahead of CES\u00ae 2027, the world\u2019s largest consumer electronics and IT trade show, to unveil a new vision for its Device eXperience (DX)\u2026",
-      "url": "https://news.samsung.com/global/invitation-samsung-electronics-to-unveil-wide-range-of-new-products-for-2027-at-the-first-look",
-      "date": "Dec 03",
-      "year": "2026",
-      "timestamp": "2026-12-03T08:00:00+00:00",
-      "category": "Consumer Hardware"
     }
   ]
 }
