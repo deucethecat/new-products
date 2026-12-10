@@ -1,7 +1,27 @@
 {
-  "generated_at": "2026-12-08T23:54:07.601005+00:00",
-  "count": 12,
+  "generated_at": "2026-12-10T03:54:35.143764+00:00",
+  "count": 11,
   "launches": [
+    {
+      "company": "Google",
+      "title": "Google DeepMind and Cancer Research UK are launching a new fellowship for data science.",
+      "summary": "Google DeepMind and Cancer Research UK launch a data science fellowship to build agentic AI tools for cancer research. Get the details.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cancer-research-uk-fellowship/",
+      "date": "Dec 09",
+      "year": "2026",
+      "timestamp": "2026-12-09T17:00:00+00:00",
+      "category": "Other"
+    },
+    {
+      "company": "PlayStation",
+      "title": "Gran Turismo 7 Spec IV (Part 2) launches today, The Playerbase winner announced",
+      "summary": "The Gran Turismo 7 experience continues to grow as Spec IV Part 2 arrives today, bringing new cars, fresh challenges, and more ways to share the joy of driving. From the return of \u2026",
+      "url": "https://blog.playstation.com/2026/12/09/gran-turismo-7-spec-iv-part-2-launches-today-the-playerbase-winner-announced/",
+      "date": "Dec 09",
+      "year": "2026",
+      "timestamp": "2026-12-09T14:11:36+00:00",
+      "category": "Cars"
+    },
     {
       "company": "Xbox",
       "title": "Dyson Spheres and Magnetism in The Planet Crafter: Magnetaris DLC \u2013 Out Today",
@@ -80,36 +100,6 @@
       "date": "Dec 08",
       "year": "2026",
       "timestamp": "2026-12-08T12:35:10+00:00",
-      "category": "Other"
-    },
-    {
-      "company": "PlayStation",
-      "title": "Ananta launches on PS5 January 15, 2027, new gameplay revealed",
-      "summary": "The urban open-world RPG Ananta launches on PlayStation 5 January 15, 2027. Today, we&#8217;re excited to share a brand-new gameplay trailer highlighting Ananta\u2019s single-player exp\u2026",
-      "url": "https://blog.playstation.com/2026/12/07/ananta-launches-on-ps5-january-15-2027-new-gameplay-revealed/",
-      "date": "Dec 08",
-      "year": "2026",
-      "timestamp": "2026-12-08T02:00:33+00:00",
-      "category": "Video Games"
-    },
-    {
-      "company": "Xbox",
-      "title": "Blizzard Announces BlizzCon 2028",
-      "summary": "The post Blizzard Announces BlizzCon 2028 appeared first on XBOX Wire.",
-      "url": "https://news.xbox.com/en-us/2026/12/07/blizzard-announces-blizzcon-2028/",
-      "date": "Dec 07",
-      "year": "2026",
-      "timestamp": "2026-12-07T18:30:00+00:00",
-      "category": "Video Games"
-    },
-    {
-      "company": "Google",
-      "title": "Join Google and Kaggle\u2019s new AI Evaluation Intensive",
-      "summary": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
-      "date": "Dec 07",
-      "year": "2026",
-      "timestamp": "2026-12-07T18:00:00+00:00",
       "category": "Other"
     },
     {
