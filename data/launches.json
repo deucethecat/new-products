@@ -1,16 +1,116 @@
 {
-  "generated_at": "2026-12-10T03:54:35.143764+00:00",
-  "count": 11,
+  "generated_at": "2026-12-11T06:22:44.969300+00:00",
+  "count": 16,
   "launches": [
     {
-      "company": "Google",
-      "title": "Google DeepMind and Cancer Research UK are launching a new fellowship for data science.",
-      "summary": "Google DeepMind and Cancer Research UK launch a data science fellowship to build agentic AI tools for cancer research. Get the details.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cancer-research-uk-fellowship/",
-      "date": "Dec 09",
+      "company": "Samsung",
+      "title": "Samsung Expands Smart Home Savings to 42 US States",
+      "summary": "Samsung Electronics today announced that Smart Home Savings, a service developed with Hartford Steam Boiler (HSB), is now available in 42 U.S. states. Following initial pilot progr\u2026",
+      "url": "https://news.samsung.com/global/samsung-expands-smart-home-savings-to-42-us-states",
+      "date": "Dec 11",
       "year": "2026",
-      "timestamp": "2026-12-09T17:00:00+00:00",
+      "timestamp": "2026-12-11T08:00:00+00:00",
+      "category": "Video Games"
+    },
+    {
+      "company": "Google",
+      "title": "Dispatch, REPLACED, OKU, and more indie games launch on Googlebooks and more devices.",
+      "summary": "Play indie hits like Dispatch and REPLACED on Google Play and Googlebook with cross-device saves. Get the details and pre-register today.",
+      "url": "https://blog.google/products-and-platforms/platforms/google-play/googlebook-indie-games/",
+      "date": "Dec 11",
+      "year": "2026",
+      "timestamp": "2026-12-11T03:00:00+00:00",
+      "category": "Consumer Hardware"
+    },
+    {
+      "company": "Xbox",
+      "title": "Spyro: A Realm Beyond Arrives April 2, 2027- Here\u2019s How It Became a True Open World Game for the First Time",
+      "summary": "During The Game Awards, Spyro fans got their first in-depth look at the world, characters and gameplay of the upcoming Spyro: A Realm Beyond, alongside the news that the game will \u2026",
+      "url": "https://news.xbox.com/en-us/2026/12/10/spyro-a-realm-beyond-arrives-april-2-2027/",
+      "date": "Dec 11",
+      "year": "2026",
+      "timestamp": "2026-12-11T02:55:00+00:00",
+      "category": "Gaming"
+    },
+    {
+      "company": "Xbox",
+      "title": "How the Umbral Grapple is Evolving Combat for Lords of the Fallen II",
+      "summary": "The wait is almost over. CI Games officially announced at The Game Awards that Lords of the Fallen II will launch April 29, 2027, for XBOX Series X&#124;S, unveiling an action-pack\u2026",
+      "url": "https://news.xbox.com/en-us/2026/12/10/how-the-umbral-grapple-is-evolving-combat-for-lords-of-the-fallen-ii/",
+      "date": "Dec 11",
+      "year": "2026",
+      "timestamp": "2026-12-11T02:40:00+00:00",
+      "category": "Video Games"
+    },
+    {
+      "company": "Samsung",
+      "title": "Verizon and Samsung Launch Sites With Next-Generation vRAN",
+      "summary": "Samsung Electronics and Verizon today announced the successful launch of commercial sites using Samsung\u2019s virtualized RAN (vRAN) powered by the Intel Xeon 6 SoC featuring up to 72 \u2026",
+      "url": "https://news.samsung.com/global/verizon-and-samsung-launch-sites-with-next-generation-vran",
+      "date": "Dec 10",
+      "year": "2026",
+      "timestamp": "2026-12-10T23:00:00+00:00",
       "category": "Other"
+    },
+    {
+      "company": "Google",
+      "title": "New updates to SynthID Detector",
+      "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "date": "Dec 10",
+      "year": "2026",
+      "timestamp": "2026-12-10T17:00:00+00:00",
+      "category": "Developer Tools"
+    },
+    {
+      "company": "Meta",
+      "title": "Less busywork, more room to grow: Muse for Small Business launches in Australia",
+      "summary": "Muse for Small Business launches in Australia today bringing connected business tools and Meta activity together to help owners get work done. The post Less busywork, more room to \u2026",
+      "url": "https://about.fb.com/news/2026/12/muse-for-small-business-launches-in-australia/",
+      "date": "Dec 10",
+      "year": "2026",
+      "timestamp": "2026-12-10T16:00:49+00:00",
+      "category": "Other"
+    },
+    {
+      "company": "Amazon",
+      "title": "Amazon Leo adds Relativity Space to its launch lineup with 70+ Terran R launches",
+      "summary": "The agreement adds reusable, heavy-lift capacity to help Amazon Leo deploy future generations of its satellite network.",
+      "url": "https://www.aboutamazon.com/news/amazon-leo/amazon-leo-relativity-space-terran-r-launches?utm_source=rss",
+      "date": "Dec 10",
+      "year": "2026",
+      "timestamp": "2026-12-10T15:00:31+00:00",
+      "category": "Other"
+    },
+    {
+      "company": "Google",
+      "title": "Intelligent eyewear is here: 10 ways to get the most out of your frames",
+      "summary": "Our new intelligent eyewear from Gentle Monster and Warby Parker is available today. Try these 10 hands-free features.",
+      "url": "https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/",
+      "date": "Dec 10",
+      "year": "2026",
+      "timestamp": "2026-12-10T14:00:00+00:00",
+      "category": "Other"
+    },
+    {
+      "company": "Meta",
+      "title": "Instagram Launches a Real-Time Microdrama, Celebrating the Connections Behind Creative Collaboration",
+      "summary": "Today Instagram released its second microdrama series in India. The series is aimed at highlighting how connections often prompt people to take creative chances. The post Instagram\u2026",
+      "url": "https://about.fb.com/news/2026/12/instagram-launches-a-real-time-microdrama-celebrating-the-connections-behind-creative-collaboration/",
+      "date": "Dec 10",
+      "year": "2026",
+      "timestamp": "2026-12-10T13:03:47+00:00",
+      "category": "Other"
+    },
+    {
+      "company": "PlayStation",
+      "title": "Behind the Gran Turismo 7 Spec IV Update: An Interview with Series Producer Kazunori Yamauchi",
+      "summary": "Part 2 of the free Gran Turismo 7 Spec IV update launches today, December 10. Along with the return of the classic original circuit Autumn Ring\u2014now featuring new layouts\u2014the update\u2026",
+      "url": "https://blog.playstation.com/2026/12/10/behind-the-gran-turismo-7-spec-iv-update-an-interview-with-series-producer-kazunori-yamauchi/",
+      "date": "Dec 10",
+      "year": "2026",
+      "timestamp": "2026-12-10T13:00:15+00:00",
+      "category": "Wearables"
     },
     {
       "company": "PlayStation",
@@ -23,26 +123,6 @@
       "category": "Cars"
     },
     {
-      "company": "Xbox",
-      "title": "Dyson Spheres and Magnetism in The Planet Crafter: Magnetaris DLC \u2013 Out Today",
-      "summary": "Build a Dyson Sphere to Tame a Magnetic Planet A New Planet for Terraformers Magnetaris is the first planet where the atmosphere isn&#8217;t a terraformer&#8217;s biggest problem. \u2026",
-      "url": "https://news.xbox.com/en-us/2026/12/08/dyson-spheres-and-magnetism-in-the-planet-crafter-magnetaris/",
-      "date": "Dec 08",
-      "year": "2026",
-      "timestamp": "2026-12-08T21:00:00+00:00",
-      "category": "Video Games"
-    },
-    {
-      "company": "Xbox",
-      "title": "Phasmophobia Launches 42 Edgefield Road Rework, Customizations and More",
-      "summary": "Over the last six years, Phasmophobia has grown into an experience shared by millions of Ghost Hunters around the world. At Kinetic Games, we&#8217;ve always wanted it to be a game\u2026",
-      "url": "https://news.xbox.com/en-us/2026/12/08/phasmophobia-launches-42-edgefield-road-rework/",
-      "date": "Dec 08",
-      "year": "2026",
-      "timestamp": "2026-12-08T20:00:00+00:00",
-      "category": "Gaming"
-    },
-    {
       "company": "PlayStation",
       "title": "Payday: Aces High brings action-filled heists to PS VR2 in 2027",
       "summary": "Hey there PS VR2 players, we are happy to announce that our hit VR title Payday: Aces High is coming to PS VR2 in early 2027! In this solo and co-op game, you get to put on the mas\u2026",
@@ -53,26 +133,6 @@
       "category": "Gaming"
     },
     {
-      "company": "Xbox",
-      "title": "Play Grand Theft Auto VI on Your Samsung Smart TV \u2013 No Console Required",
-      "summary": "Today, for the first time, you can play Grand Theft Auto VI, the highest-selling game at launch in XBOX history, without a console on a Samsung Smart TV through XBOX Cloud Gaming. \u2026",
-      "url": "https://news.xbox.com/en-us/2026/12/08/grand-theft-auto-6-xbox-cloud-samsung-tvs-gta/",
-      "date": "Dec 08",
-      "year": "2026",
-      "timestamp": "2026-12-08T18:00:00+00:00",
-      "category": "Video Games"
-    },
-    {
-      "company": "Google",
-      "title": "Introducing Nano Banana 3 and a fresh new image experience in Gemini",
-      "summary": "Announcing Nano Banana 3 in the Gemini app, bringing style packs and precision editing controls to your visual workflows.",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
-      "date": "Dec 08",
-      "year": "2026",
-      "timestamp": "2026-12-08T17:00:00+00:00",
-      "category": "AI / Models"
-    },
-    {
       "company": "PlayStation",
       "title": "Relive your year of gaming with PlayStation Wrap-Up 2026, available starting this week",
       "summary": "What a year for video games! 2026 has been packed with awesome releases like Marvel\u2019s Wolverine, Saros, MARVEL T\u014dkon: Fighting Souls, Resident Evil Requiem, Control Resonant, and o\u2026",
@@ -81,16 +141,6 @@
       "year": "2026",
       "timestamp": "2026-12-08T16:00:04+00:00",
       "category": "Video Games"
-    },
-    {
-      "company": "PlayStation",
-      "title": "Announcing Nickelodeon Cozy Adventures, coming to PS5 Spring 2027",
-      "summary": "Have you ever wanted to hang out with Nickelodeon characters from iconic franchises including SpongeBob, Avatar the Last Airbender, TMNT, and Garfield? Well, that\u2019s what Nickelodeo\u2026",
-      "url": "https://blog.playstation.com/2026/12/08/announcing-nickelodeon-cozy-adventures-coming-to-ps5-spring-2027/",
-      "date": "Dec 08",
-      "year": "2026",
-      "timestamp": "2026-12-08T13:30:15+00:00",
-      "category": "Other"
     },
     {
       "company": "Meta",
