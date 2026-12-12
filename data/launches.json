@@ -1,7 +1,27 @@
 {
-  "generated_at": "2026-12-11T06:22:44.969300+00:00",
+  "generated_at": "2026-12-12T06:20:24.208914+00:00",
   "count": 16,
   "launches": [
+    {
+      "company": "PlayStation",
+      "title": "The music of Until Dawn 2: composer revealed, soundtrack detailed",
+      "summary": "Today\u2019s Until Dawn 2 Live showcase at Alamo Drafthouse offered a closer look at the haunting paradise of Akishima Island, with new gameplay, a panel with the cast and more. If you \u2026",
+      "url": "https://blog.playstation.com/2026/12/11/the-music-of-until-dawn-2-composer-revealed-soundtrack-detailed/",
+      "date": "Dec 12",
+      "year": "2026",
+      "timestamp": "2026-12-12T04:08:37+00:00",
+      "category": "Other"
+    },
+    {
+      "company": "Xbox",
+      "title": "Brave the Flooded Banks of the Tigris in Gallipoli\u2019s new Hanna Expedition",
+      "summary": "On December 3, Gallipoli got its biggest update since launch. The Hanna Expedition is free for everyone who owns the game on XBOX Series X&#124;S and PC, and it moves the fighting \u2026",
+      "url": "https://news.xbox.com/en-us/2026/12/11/brave-the-flooded-banks-of-the-tigris-in-gallipolis-new-hanna-expedition/",
+      "date": "Dec 11",
+      "year": "2026",
+      "timestamp": "2026-12-11T20:30:00+00:00",
+      "category": "Video Games"
+    },
     {
       "company": "Samsung",
       "title": "Samsung Expands Smart Home Savings to 42 US States",
@@ -133,16 +153,6 @@
       "category": "Gaming"
     },
     {
-      "company": "PlayStation",
-      "title": "Relive your year of gaming with PlayStation Wrap-Up 2026, available starting this week",
-      "summary": "What a year for video games! 2026 has been packed with awesome releases like Marvel\u2019s Wolverine, Saros, MARVEL T\u014dkon: Fighting Souls, Resident Evil Requiem, Control Resonant, and o\u2026",
-      "url": "https://blog.playstation.com/2026/12/08/relive-your-year-of-gaming-with-playstation-wrap-up-2026-available-starting-this-week/",
-      "date": "Dec 08",
-      "year": "2026",
-      "timestamp": "2026-12-08T16:00:04+00:00",
-      "category": "Video Games"
-    },
-    {
       "company": "Meta",
       "title": "WhatsApp Launches Scam Alert; Strengthens Collaboration With SEBI To Drive Awareness On Investment Scams In India",
       "summary": "The Securities and Exchange Board of India (SEBI) and WhatsApp have reinforced their ongoing collaboration to combat frauds and scams, with a continued focus on investor awareness \u2026",
@@ -151,16 +161,6 @@
       "year": "2026",
       "timestamp": "2026-12-08T12:35:10+00:00",
       "category": "Other"
-    },
-    {
-      "company": "Meta",
-      "title": "Meet Muse: Your Personal AI Agent, Now in the EU",
-      "summary": "From booking a ski weekend in the French Alps to finding the fashion from your saved Reels in Milan, or sourcing handmade gifts at Berlin\u2019s Christmas markets to suit the people on \u2026",
-      "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
-      "date": "Dec 07",
-      "year": "2026",
-      "timestamp": "2026-12-07T14:00:55+00:00",
-      "category": "AI / Models"
     }
   ]
 }
