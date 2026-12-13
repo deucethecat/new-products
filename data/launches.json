@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T06:20:24.208914+00:00",
-  "count": 16,
+  "generated_at": "2026-12-13T05:00:13.447494+00:00",
+  "count": 13,
   "launches": [
     {
       "company": "PlayStation",
@@ -51,16 +51,6 @@
       "year": "2026",
       "timestamp": "2026-12-11T02:55:00+00:00",
       "category": "Gaming"
-    },
-    {
-      "company": "Xbox",
-      "title": "How the Umbral Grapple is Evolving Combat for Lords of the Fallen II",
-      "summary": "The wait is almost over. CI Games officially announced at The Game Awards that Lords of the Fallen II will launch April 29, 2027, for XBOX Series X&#124;S, unveiling an action-pack\u2026",
-      "url": "https://news.xbox.com/en-us/2026/12/10/how-the-umbral-grapple-is-evolving-combat-for-lords-of-the-fallen-ii/",
-      "date": "Dec 11",
-      "year": "2026",
-      "timestamp": "2026-12-11T02:40:00+00:00",
-      "category": "Video Games"
     },
     {
       "company": "Samsung",
@@ -141,26 +131,6 @@
       "year": "2026",
       "timestamp": "2026-12-09T14:11:36+00:00",
       "category": "Cars"
-    },
-    {
-      "company": "PlayStation",
-      "title": "Payday: Aces High brings action-filled heists to PS VR2 in 2027",
-      "summary": "Hey there PS VR2 players, we are happy to announce that our hit VR title Payday: Aces High is coming to PS VR2 in early 2027! In this solo and co-op game, you get to put on the mas\u2026",
-      "url": "https://blog.playstation.com/2026/12/08/payday-aces-high-brings-action-filled-heists-to-ps-vr2-in-2027/",
-      "date": "Dec 08",
-      "year": "2026",
-      "timestamp": "2026-12-08T19:54:06+00:00",
-      "category": "Gaming"
-    },
-    {
-      "company": "Meta",
-      "title": "WhatsApp Launches Scam Alert; Strengthens Collaboration With SEBI To Drive Awareness On Investment Scams In India",
-      "summary": "The Securities and Exchange Board of India (SEBI) and WhatsApp have reinforced their ongoing collaboration to combat frauds and scams, with a continued focus on investor awareness \u2026",
-      "url": "https://about.fb.com/news/2026/12/whatsapp-launches-scam-alert-strengthens-collaboration-with-sebi-to-drive-awareness-on-investment-scams-in-india/",
-      "date": "Dec 08",
-      "year": "2026",
-      "timestamp": "2026-12-08T12:35:10+00:00",
-      "category": "Other"
     }
   ]
 }
