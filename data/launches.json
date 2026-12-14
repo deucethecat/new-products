@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T05:00:13.447494+00:00",
-  "count": 13,
+  "generated_at": "2026-12-14T04:06:28.910944+00:00",
+  "count": 10,
   "launches": [
     {
       "company": "PlayStation",
@@ -23,16 +23,6 @@
       "category": "Video Games"
     },
     {
-      "company": "Samsung",
-      "title": "Samsung Expands Smart Home Savings to 42 US States",
-      "summary": "Samsung Electronics today announced that Smart Home Savings, a service developed with Hartford Steam Boiler (HSB), is now available in 42 U.S. states. Following initial pilot progr\u2026",
-      "url": "https://news.samsung.com/global/samsung-expands-smart-home-savings-to-42-us-states",
-      "date": "Dec 11",
-      "year": "2026",
-      "timestamp": "2026-12-11T08:00:00+00:00",
-      "category": "Video Games"
-    },
-    {
       "company": "Google",
       "title": "Dispatch, REPLACED, OKU, and more indie games launch on Googlebooks and more devices.",
       "summary": "Play indie hits like Dispatch and REPLACED on Google Play and Googlebook with cross-device saves. Get the details and pre-register today.",
@@ -51,16 +41,6 @@
       "year": "2026",
       "timestamp": "2026-12-11T02:55:00+00:00",
       "category": "Gaming"
-    },
-    {
-      "company": "Samsung",
-      "title": "Verizon and Samsung Launch Sites With Next-Generation vRAN",
-      "summary": "Samsung Electronics and Verizon today announced the successful launch of commercial sites using Samsung\u2019s virtualized RAN (vRAN) powered by the Intel Xeon 6 SoC featuring up to 72 \u2026",
-      "url": "https://news.samsung.com/global/verizon-and-samsung-launch-sites-with-next-generation-vran",
-      "date": "Dec 10",
-      "year": "2026",
-      "timestamp": "2026-12-10T23:00:00+00:00",
-      "category": "Other"
     },
     {
       "company": "Google",
@@ -121,16 +101,6 @@
       "year": "2026",
       "timestamp": "2026-12-10T13:00:15+00:00",
       "category": "Wearables"
-    },
-    {
-      "company": "PlayStation",
-      "title": "Gran Turismo 7 Spec IV (Part 2) launches today, The Playerbase winner announced",
-      "summary": "The Gran Turismo 7 experience continues to grow as Spec IV Part 2 arrives today, bringing new cars, fresh challenges, and more ways to share the joy of driving. From the return of \u2026",
-      "url": "https://blog.playstation.com/2026/12/09/gran-turismo-7-spec-iv-part-2-launches-today-the-playerbase-winner-announced/",
-      "date": "Dec 09",
-      "year": "2026",
-      "timestamp": "2026-12-09T14:11:36+00:00",
-      "category": "Cars"
     }
   ]
 }
