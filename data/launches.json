@@ -1,7 +1,37 @@
 {
-  "generated_at": "2026-12-14T04:06:28.910944+00:00",
-  "count": 10,
+  "generated_at": "2026-12-15T10:32:13.106946+00:00",
+  "count": 5,
   "launches": [
+    {
+      "company": "Xbox",
+      "title": "Judas \u2013 A Fresh Look at Ken Levine\u2019s Next Game Coming to XBOX in 2027",
+      "summary": "Hey Xbox players! We just dropped a brand-new look at Judas at The Game Awards, and we can finally share that the game launches on Xbox Series X&#124;S in 2027. Welcome to the Mayf\u2026",
+      "url": "https://news.xbox.com/en-us/2026/12/14/judas-fresh-look-ken-levine-next-game/",
+      "date": "Dec 14",
+      "year": "2026",
+      "timestamp": "2026-12-14T22:00:00+00:00",
+      "category": "Video Games"
+    },
+    {
+      "company": "Xbox",
+      "title": "Star Wars: Knights of the Old Republic \u2014 Jennifer Hale Returns to Voice Bastila Shan in Upcoming Remake",
+      "summary": "The original Star Wars: Knights of the Old Republic is one of the most iconic games to launch on the original XBOX, full of memorable characters, cinematic battles, and a dramatic \u2026",
+      "url": "https://news.xbox.com/en-us/2026/12/14/star-wars-knights-of-the-old-republic-jennifer-hale-returns/",
+      "date": "Dec 14",
+      "year": "2026",
+      "timestamp": "2026-12-14T16:00:00+00:00",
+      "category": "Video Games"
+    },
+    {
+      "company": "PlayStation",
+      "title": "PBA Pro Bowling 2027 rolls onto PS5 December 17",
+      "summary": "Hey PlayStation community! PBA Pro Bowling 2027 is coming to PS5 on December 17. This is our first back-to-back release for the series, so we wanted to explain why, show you what&#\u2026",
+      "url": "https://blog.playstation.com/2026/12/14/pba-pro-bowling-2027-rolls-onto-ps5-december-17/",
+      "date": "Dec 14",
+      "year": "2026",
+      "timestamp": "2026-12-14T13:00:11+00:00",
+      "category": "Video Games"
+    },
     {
       "company": "PlayStation",
       "title": "The music of Until Dawn 2: composer revealed, soundtrack detailed",
@@ -21,86 +51,6 @@
       "year": "2026",
       "timestamp": "2026-12-11T20:30:00+00:00",
       "category": "Video Games"
-    },
-    {
-      "company": "Google",
-      "title": "Dispatch, REPLACED, OKU, and more indie games launch on Googlebooks and more devices.",
-      "summary": "Play indie hits like Dispatch and REPLACED on Google Play and Googlebook with cross-device saves. Get the details and pre-register today.",
-      "url": "https://blog.google/products-and-platforms/platforms/google-play/googlebook-indie-games/",
-      "date": "Dec 11",
-      "year": "2026",
-      "timestamp": "2026-12-11T03:00:00+00:00",
-      "category": "Consumer Hardware"
-    },
-    {
-      "company": "Xbox",
-      "title": "Spyro: A Realm Beyond Arrives April 2, 2027- Here\u2019s How It Became a True Open World Game for the First Time",
-      "summary": "During The Game Awards, Spyro fans got their first in-depth look at the world, characters and gameplay of the upcoming Spyro: A Realm Beyond, alongside the news that the game will \u2026",
-      "url": "https://news.xbox.com/en-us/2026/12/10/spyro-a-realm-beyond-arrives-april-2-2027/",
-      "date": "Dec 11",
-      "year": "2026",
-      "timestamp": "2026-12-11T02:55:00+00:00",
-      "category": "Gaming"
-    },
-    {
-      "company": "Google",
-      "title": "New updates to SynthID Detector",
-      "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-      "date": "Dec 10",
-      "year": "2026",
-      "timestamp": "2026-12-10T17:00:00+00:00",
-      "category": "Developer Tools"
-    },
-    {
-      "company": "Meta",
-      "title": "Less busywork, more room to grow: Muse for Small Business launches in Australia",
-      "summary": "Muse for Small Business launches in Australia today bringing connected business tools and Meta activity together to help owners get work done. The post Less busywork, more room to \u2026",
-      "url": "https://about.fb.com/news/2026/12/muse-for-small-business-launches-in-australia/",
-      "date": "Dec 10",
-      "year": "2026",
-      "timestamp": "2026-12-10T16:00:49+00:00",
-      "category": "Other"
-    },
-    {
-      "company": "Amazon",
-      "title": "Amazon Leo adds Relativity Space to its launch lineup with 70+ Terran R launches",
-      "summary": "The agreement adds reusable, heavy-lift capacity to help Amazon Leo deploy future generations of its satellite network.",
-      "url": "https://www.aboutamazon.com/news/amazon-leo/amazon-leo-relativity-space-terran-r-launches?utm_source=rss",
-      "date": "Dec 10",
-      "year": "2026",
-      "timestamp": "2026-12-10T15:00:31+00:00",
-      "category": "Other"
-    },
-    {
-      "company": "Google",
-      "title": "Intelligent eyewear is here: 10 ways to get the most out of your frames",
-      "summary": "Our new intelligent eyewear from Gentle Monster and Warby Parker is available today. Try these 10 hands-free features.",
-      "url": "https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/",
-      "date": "Dec 10",
-      "year": "2026",
-      "timestamp": "2026-12-10T14:00:00+00:00",
-      "category": "Other"
-    },
-    {
-      "company": "Meta",
-      "title": "Instagram Launches a Real-Time Microdrama, Celebrating the Connections Behind Creative Collaboration",
-      "summary": "Today Instagram released its second microdrama series in India. The series is aimed at highlighting how connections often prompt people to take creative chances. The post Instagram\u2026",
-      "url": "https://about.fb.com/news/2026/12/instagram-launches-a-real-time-microdrama-celebrating-the-connections-behind-creative-collaboration/",
-      "date": "Dec 10",
-      "year": "2026",
-      "timestamp": "2026-12-10T13:03:47+00:00",
-      "category": "Other"
-    },
-    {
-      "company": "PlayStation",
-      "title": "Behind the Gran Turismo 7 Spec IV Update: An Interview with Series Producer Kazunori Yamauchi",
-      "summary": "Part 2 of the free Gran Turismo 7 Spec IV update launches today, December 10. Along with the return of the classic original circuit Autumn Ring\u2014now featuring new layouts\u2014the update\u2026",
-      "url": "https://blog.playstation.com/2026/12/10/behind-the-gran-turismo-7-spec-iv-update-an-interview-with-series-producer-kazunori-yamauchi/",
-      "date": "Dec 10",
-      "year": "2026",
-      "timestamp": "2026-12-10T13:00:15+00:00",
-      "category": "Wearables"
     }
   ]
 }
