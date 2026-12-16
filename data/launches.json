@@ -1,7 +1,47 @@
 {
-  "generated_at": "2026-12-15T10:32:13.106946+00:00",
-  "count": 5,
+  "generated_at": "2026-12-16T06:18:59.391143+00:00",
+  "count": 7,
   "launches": [
+    {
+      "company": "Meta",
+      "title": "Muse is Now in India and Connects People with the Brands they Love and Use Daily",
+      "summary": "Connectors and Website Experiences Available At Launch. The post Muse is Now in India and Connects People with the Brands they Love and Use Daily appeared first on Meta Newsroom.",
+      "url": "https://about.fb.com/news/2026/12/muse-is-now-in-india-and-connects-people-with-the-brands-they-love-and-use-daily/",
+      "date": "Dec 16",
+      "year": "2026",
+      "timestamp": "2026-12-16T05:24:13+00:00",
+      "category": "Other"
+    },
+    {
+      "company": "Meta",
+      "title": "Muse Is Now Available in India: The World\u2019s First Personal AI Agent Built for Everyone",
+      "summary": "Muse, Meta\u2019s personal AI agent is now available in India. The post Muse Is Now Available in India: The World\u2019s First Personal AI Agent Built for Everyone appeared first on Meta New\u2026",
+      "url": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/",
+      "date": "Dec 16",
+      "year": "2026",
+      "timestamp": "2026-12-16T05:16:27+00:00",
+      "category": "AI / Models"
+    },
+    {
+      "company": "Google",
+      "title": "Introducing Lyria 4 in Google Flow Music",
+      "summary": "Lyria 4 launches in Google Flow Music with precise editing, audio references, stem separation, lyric translation, and more.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/",
+      "date": "Dec 15",
+      "year": "2026",
+      "timestamp": "2026-12-15T18:00:00+00:00",
+      "category": "Audio"
+    },
+    {
+      "company": "Google",
+      "title": "Announcing the first research projects selected for REPLIQA",
+      "summary": "Today we\u2019re announcing the selection of the first cohort of research projects for the REPLIQA initiative.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/first-research-projects-selected-repliqa/",
+      "date": "Dec 15",
+      "year": "2026",
+      "timestamp": "2026-12-15T18:00:00+00:00",
+      "category": "Other"
+    },
     {
       "company": "Xbox",
       "title": "Judas \u2013 A Fresh Look at Ken Levine\u2019s Next Game Coming to XBOX in 2027",
@@ -30,26 +70,6 @@
       "date": "Dec 14",
       "year": "2026",
       "timestamp": "2026-12-14T13:00:11+00:00",
-      "category": "Video Games"
-    },
-    {
-      "company": "PlayStation",
-      "title": "The music of Until Dawn 2: composer revealed, soundtrack detailed",
-      "summary": "Today\u2019s Until Dawn 2 Live showcase at Alamo Drafthouse offered a closer look at the haunting paradise of Akishima Island, with new gameplay, a panel with the cast and more. If you \u2026",
-      "url": "https://blog.playstation.com/2026/12/11/the-music-of-until-dawn-2-composer-revealed-soundtrack-detailed/",
-      "date": "Dec 12",
-      "year": "2026",
-      "timestamp": "2026-12-12T04:08:37+00:00",
-      "category": "Other"
-    },
-    {
-      "company": "Xbox",
-      "title": "Brave the Flooded Banks of the Tigris in Gallipoli\u2019s new Hanna Expedition",
-      "summary": "On December 3, Gallipoli got its biggest update since launch. The Hanna Expedition is free for everyone who owns the game on XBOX Series X&#124;S and PC, and it moves the fighting \u2026",
-      "url": "https://news.xbox.com/en-us/2026/12/11/brave-the-flooded-banks-of-the-tigris-in-gallipolis-new-hanna-expedition/",
-      "date": "Dec 11",
-      "year": "2026",
-      "timestamp": "2026-12-11T20:30:00+00:00",
       "category": "Video Games"
     }
   ]
