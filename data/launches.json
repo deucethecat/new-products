@@ -1,7 +1,27 @@
 {
-  "generated_at": "2026-12-16T06:18:59.391143+00:00",
-  "count": 7,
+  "generated_at": "2026-12-16T21:30:03.069350+00:00",
+  "count": 9,
   "launches": [
+    {
+      "company": "Google",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "summary": "Today, we\u2019re announcing Gemini Live 1 and Gemini Live Duplex 1, pushing the frontier of natural, real-time audio and video conversation.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "date": "Dec 16",
+      "year": "2026",
+      "timestamp": "2026-12-16T20:00:00+00:00",
+      "category": "Audio"
+    },
+    {
+      "company": "Google",
+      "title": "Drive more ROI in 2027 with December\u2019s Google Marketing Platform Drop",
+      "summary": "Boost campaign ROI with 2026 Google Marketing Platform launches, including Commerce Media Suite and Gemini tools. See what's new.",
+      "url": "https://blog.google/products/marketingplatform/360/google-marketing-platform-drop-december-2026/",
+      "date": "Dec 16",
+      "year": "2026",
+      "timestamp": "2026-12-16T14:00:00+00:00",
+      "category": "AI / Models"
+    },
     {
       "company": "Meta",
       "title": "Muse is Now in India and Connects People with the Brands they Love and Use Daily",
@@ -24,16 +44,6 @@
     },
     {
       "company": "Google",
-      "title": "Introducing Lyria 4 in Google Flow Music",
-      "summary": "Lyria 4 launches in Google Flow Music with precise editing, audio references, stem separation, lyric translation, and more.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/",
-      "date": "Dec 15",
-      "year": "2026",
-      "timestamp": "2026-12-15T18:00:00+00:00",
-      "category": "Audio"
-    },
-    {
-      "company": "Google",
       "title": "Announcing the first research projects selected for REPLIQA",
       "summary": "Today we\u2019re announcing the selection of the first cohort of research projects for the REPLIQA initiative.",
       "url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/first-research-projects-selected-repliqa/",
@@ -41,6 +51,16 @@
       "year": "2026",
       "timestamp": "2026-12-15T18:00:00+00:00",
       "category": "Other"
+    },
+    {
+      "company": "Google",
+      "title": "Introducing Lyria 4 in Google Flow Music",
+      "summary": "Lyria 4 launches in Google Flow Music with precise editing, audio references, stem separation, lyric translation, and more.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/",
+      "date": "Dec 15",
+      "year": "2026",
+      "timestamp": "2026-12-15T18:00:00+00:00",
+      "category": "Audio"
     },
     {
       "company": "Xbox",
