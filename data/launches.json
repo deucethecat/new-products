@@ -1,7 +1,47 @@
 {
-  "generated_at": "2026-12-16T21:30:03.069350+00:00",
-  "count": 9,
+  "generated_at": "2026-12-17T18:11:54.506181+00:00",
+  "count": 10,
   "launches": [
+    {
+      "company": "Google",
+      "title": "A new fund to help scientists validate AI-generated ideas",
+      "summary": "We're launching a research activation fund to help global scientists use AI to speed up life-saving, world-changing breakthroughs.",
+      "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/",
+      "date": "Dec 17",
+      "year": "2026",
+      "timestamp": "2026-12-17T17:00:00+00:00",
+      "category": "Other"
+    },
+    {
+      "company": "PlayStation",
+      "title": "Escape the Backrooms invites you to the Afterparty Update, live today",
+      "summary": "The time for celebration is over, Wanderers, now it\u2019s time for the Afterparty. Today, we\u2019re launching the Afterparty Update for Escape the Backrooms, bringing three new terrifying \u2026",
+      "url": "https://blog.playstation.com/2026/12/17/escape-the-backrooms-invites-you-to-the-afterparty-update-live-today/",
+      "date": "Dec 17",
+      "year": "2026",
+      "timestamp": "2026-12-17T12:00:55+00:00",
+      "category": "Consumer Software"
+    },
+    {
+      "company": "Xbox",
+      "title": "Mega Man: Dual Override Launches April 23, 2027, for XBOX Series X|S",
+      "summary": "The release date for Mega Man: Dual Override will be on April 23rd, 2027, and pre-orders are now available on the XBOX Store. Information introduced in this blog can also be seen i\u2026",
+      "url": "https://news.xbox.com/en-us/2026/12/16/mega-man-dual-override-launches-april-23-2027-for-xbox/",
+      "date": "Dec 17",
+      "year": "2026",
+      "timestamp": "2026-12-17T00:30:00+00:00",
+      "category": "Video Games"
+    },
+    {
+      "company": "PlayStation",
+      "title": "Mega Man: Dual Override launches April 23 on PS5 & PS4",
+      "summary": "For nearly four decades, Mega Man has been jumping through boss doors, busting bots, and foiling Dr. Wily\u2019s evil schemes in his fight for everlasting peace. On December 17, the Blu\u2026",
+      "url": "https://blog.playstation.com/2026/12/16/mega-man-dual-override-launches-april-23-on-ps5-ps4/",
+      "date": "Dec 16",
+      "year": "2026",
+      "timestamp": "2026-12-16T22:31:16+00:00",
+      "category": "Other"
+    },
     {
       "company": "Google",
       "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
@@ -11,6 +51,16 @@
       "year": "2026",
       "timestamp": "2026-12-16T20:00:00+00:00",
       "category": "Audio"
+    },
+    {
+      "company": "Google",
+      "title": "Here\u2019s how we're helping communities and public health teams with Outbreak Resilience.",
+      "summary": "Google launches Outbreak Resilience, using Earth AI to help health teams predict disease threats and track outbreaks. Get the details.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/google-earth-ai-outbreak-resilience/",
+      "date": "Dec 16",
+      "year": "2026",
+      "timestamp": "2026-12-16T18:00:00+00:00",
+      "category": "Other"
     },
     {
       "company": "Google",
@@ -41,46 +91,6 @@
       "year": "2026",
       "timestamp": "2026-12-16T05:16:27+00:00",
       "category": "AI / Models"
-    },
-    {
-      "company": "Google",
-      "title": "Announcing the first research projects selected for REPLIQA",
-      "summary": "Today we\u2019re announcing the selection of the first cohort of research projects for the REPLIQA initiative.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/first-research-projects-selected-repliqa/",
-      "date": "Dec 15",
-      "year": "2026",
-      "timestamp": "2026-12-15T18:00:00+00:00",
-      "category": "Other"
-    },
-    {
-      "company": "Google",
-      "title": "Introducing Lyria 4 in Google Flow Music",
-      "summary": "Lyria 4 launches in Google Flow Music with precise editing, audio references, stem separation, lyric translation, and more.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/",
-      "date": "Dec 15",
-      "year": "2026",
-      "timestamp": "2026-12-15T18:00:00+00:00",
-      "category": "Audio"
-    },
-    {
-      "company": "Xbox",
-      "title": "Judas \u2013 A Fresh Look at Ken Levine\u2019s Next Game Coming to XBOX in 2027",
-      "summary": "Hey Xbox players! We just dropped a brand-new look at Judas at The Game Awards, and we can finally share that the game launches on Xbox Series X&#124;S in 2027. Welcome to the Mayf\u2026",
-      "url": "https://news.xbox.com/en-us/2026/12/14/judas-fresh-look-ken-levine-next-game/",
-      "date": "Dec 14",
-      "year": "2026",
-      "timestamp": "2026-12-14T22:00:00+00:00",
-      "category": "Video Games"
-    },
-    {
-      "company": "Xbox",
-      "title": "Star Wars: Knights of the Old Republic \u2014 Jennifer Hale Returns to Voice Bastila Shan in Upcoming Remake",
-      "summary": "The original Star Wars: Knights of the Old Republic is one of the most iconic games to launch on the original XBOX, full of memorable characters, cinematic battles, and a dramatic \u2026",
-      "url": "https://news.xbox.com/en-us/2026/12/14/star-wars-knights-of-the-old-republic-jennifer-hale-returns/",
-      "date": "Dec 14",
-      "year": "2026",
-      "timestamp": "2026-12-14T16:00:00+00:00",
-      "category": "Video Games"
     },
     {
       "company": "PlayStation",
