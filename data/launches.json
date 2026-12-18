@@ -1,7 +1,27 @@
 {
-  "generated_at": "2026-12-17T18:11:54.506181+00:00",
-  "count": 10,
+  "generated_at": "2026-12-18T17:58:03.408738+00:00",
+  "count": 11,
   "launches": [
+    {
+      "company": "PlayStation",
+      "title": "Fate/Extra Record demo launches on PS5 today",
+      "summary": "Today your quest to emerge victorious in the Moon Holy Grail War begins. Available now at PlayStation Store, the Fate/Extra Record demo is an expansive introduction to the full gam\u2026",
+      "url": "https://blog.playstation.com/2026/12/18/fate-extra-record-demo-launches-on-ps5-today/",
+      "date": "Dec 18",
+      "year": "2026",
+      "timestamp": "2026-12-18T15:01:06+00:00",
+      "category": "Video Games"
+    },
+    {
+      "company": "Samsung",
+      "title": "Samsung and NVIDIA Collaborate To Bring HDR10+ GAMING to NVIDIA GeForce NOW",
+      "summary": "Samsung Electronics today announced a collaboration with NVIDIA to bring HDR10+ GAMING and HDR10+ ADAPTIVE to NVIDIA GeForce NOW, with plans to launch in the first half of 2027. Ge\u2026",
+      "url": "https://news.samsung.com/global/samsung-and-nvidia-collaborate-to-bring-hdr10-gaming-to-nvidia-geforce-now",
+      "date": "Dec 18",
+      "year": "2026",
+      "timestamp": "2026-12-18T08:00:00+00:00",
+      "category": "Gaming"
+    },
     {
       "company": "Google",
       "title": "A new fund to help scientists validate AI-generated ideas",
@@ -91,16 +111,6 @@
       "year": "2026",
       "timestamp": "2026-12-16T05:16:27+00:00",
       "category": "AI / Models"
-    },
-    {
-      "company": "PlayStation",
-      "title": "PBA Pro Bowling 2027 rolls onto PS5 December 17",
-      "summary": "Hey PlayStation community! PBA Pro Bowling 2027 is coming to PS5 on December 17. This is our first back-to-back release for the series, so we wanted to explain why, show you what&#\u2026",
-      "url": "https://blog.playstation.com/2026/12/14/pba-pro-bowling-2027-rolls-onto-ps5-december-17/",
-      "date": "Dec 14",
-      "year": "2026",
-      "timestamp": "2026-12-14T13:00:11+00:00",
-      "category": "Video Games"
     }
   ]
 }
