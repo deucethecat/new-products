@@ -1,7 +1,17 @@
 {
-  "generated_at": "2026-12-18T17:58:03.408738+00:00",
+  "generated_at": "2026-12-19T17:26:49.772216+00:00",
   "count": 11,
   "launches": [
+    {
+      "company": "Xbox",
+      "title": "Take on the Horde in Arcade Slay-Em-Up Outbreak Vengeance, Available Now",
+      "summary": "Welcome to your new favorite arcade extravaganza! I\u2019m Julia Wolbach, and today I\u2019m going to share covert intelligence about Outbreak Vengeance launching on XBOX Series X&#124;S and\u2026",
+      "url": "https://news.xbox.com/en-us/2026/12/18/take-on-the-horde-in-arcade-slay-em-up-outbreak-vengeance/",
+      "date": "Dec 18",
+      "year": "2026",
+      "timestamp": "2026-12-18T20:30:00+00:00",
+      "category": "Video Games"
+    },
     {
       "company": "PlayStation",
       "title": "Fate/Extra Record demo launches on PS5 today",
@@ -41,16 +51,6 @@
       "year": "2026",
       "timestamp": "2026-12-17T12:00:55+00:00",
       "category": "Consumer Software"
-    },
-    {
-      "company": "Xbox",
-      "title": "Mega Man: Dual Override Launches April 23, 2027, for XBOX Series X|S",
-      "summary": "The release date for Mega Man: Dual Override will be on April 23rd, 2027, and pre-orders are now available on the XBOX Store. Information introduced in this blog can also be seen i\u2026",
-      "url": "https://news.xbox.com/en-us/2026/12/16/mega-man-dual-override-launches-april-23-2027-for-xbox/",
-      "date": "Dec 17",
-      "year": "2026",
-      "timestamp": "2026-12-17T00:30:00+00:00",
-      "category": "Video Games"
     },
     {
       "company": "PlayStation",
