@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T17:26:49.772216+00:00",
-  "count": 11,
+  "generated_at": "2026-12-20T17:35:58.134594+00:00",
+  "count": 8,
   "launches": [
     {
       "company": "Xbox",
@@ -81,36 +81,6 @@
       "year": "2026",
       "timestamp": "2026-12-16T18:00:00+00:00",
       "category": "Other"
-    },
-    {
-      "company": "Google",
-      "title": "Drive more ROI in 2027 with December\u2019s Google Marketing Platform Drop",
-      "summary": "Boost campaign ROI with 2026 Google Marketing Platform launches, including Commerce Media Suite and Gemini tools. See what's new.",
-      "url": "https://blog.google/products/marketingplatform/360/google-marketing-platform-drop-december-2026/",
-      "date": "Dec 16",
-      "year": "2026",
-      "timestamp": "2026-12-16T14:00:00+00:00",
-      "category": "AI / Models"
-    },
-    {
-      "company": "Meta",
-      "title": "Muse is Now in India and Connects People with the Brands they Love and Use Daily",
-      "summary": "Connectors and Website Experiences Available At Launch. The post Muse is Now in India and Connects People with the Brands they Love and Use Daily appeared first on Meta Newsroom.",
-      "url": "https://about.fb.com/news/2026/12/muse-is-now-in-india-and-connects-people-with-the-brands-they-love-and-use-daily/",
-      "date": "Dec 16",
-      "year": "2026",
-      "timestamp": "2026-12-16T05:24:13+00:00",
-      "category": "Other"
-    },
-    {
-      "company": "Meta",
-      "title": "Muse Is Now Available in India: The World\u2019s First Personal AI Agent Built for Everyone",
-      "summary": "Muse, Meta\u2019s personal AI agent is now available in India. The post Muse Is Now Available in India: The World\u2019s First Personal AI Agent Built for Everyone appeared first on Meta New\u2026",
-      "url": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/",
-      "date": "Dec 16",
-      "year": "2026",
-      "timestamp": "2026-12-16T05:16:27+00:00",
-      "category": "AI / Models"
     }
   ]
 }
