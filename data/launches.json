@@ -1,7 +1,27 @@
 {
-  "generated_at": "2026-12-20T17:35:58.134594+00:00",
-  "count": 8,
+  "generated_at": "2026-12-21T21:25:49.017101+00:00",
+  "count": 5,
   "launches": [
+    {
+      "company": "PlayStation",
+      "title": "Tagah Joins Avatar Legends: The Fighting Game on PS5",
+      "summary": "After 5,000 years, Tagah breaks free and joins Avatar Legends: The Fighting Game in Patch 5.0, out today on PlayStation 5! Meet Tagah Tagah makes his fighting game debut after his \u2026",
+      "url": "https://blog.playstation.com/2026/12/21/tagah-joins-avatar-legends-the-fighting-game-on-ps5/",
+      "date": "Dec 21",
+      "year": "2026",
+      "timestamp": "2026-12-21T17:00:40+00:00",
+      "category": "Video Games"
+    },
+    {
+      "company": "PlayStation",
+      "title": "S.T.A.L.K.E.R. 2 mods arrive on PS5, ready to install today",
+      "summary": "Today, we&#8217;re launching official mod support for S.T.A.L.K.E.R. 2: Heart of Chornobyl on PS5 through the in-game Mod Browser. You can expect: Plus, a first look at what&#8217;\u2026",
+      "url": "https://blog.playstation.com/2026/12/21/s-t-a-l-k-e-r-2-mods-arrive-on-ps5-ready-to-install-today/",
+      "date": "Dec 21",
+      "year": "2026",
+      "timestamp": "2026-12-21T15:00:28+00:00",
+      "category": "Gaming"
+    },
     {
       "company": "Xbox",
       "title": "Take on the Horde in Arcade Slay-Em-Up Outbreak Vengeance, Available Now",
@@ -31,56 +51,6 @@
       "year": "2026",
       "timestamp": "2026-12-18T08:00:00+00:00",
       "category": "Gaming"
-    },
-    {
-      "company": "Google",
-      "title": "A new fund to help scientists validate AI-generated ideas",
-      "summary": "We're launching a research activation fund to help global scientists use AI to speed up life-saving, world-changing breakthroughs.",
-      "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/",
-      "date": "Dec 17",
-      "year": "2026",
-      "timestamp": "2026-12-17T17:00:00+00:00",
-      "category": "Other"
-    },
-    {
-      "company": "PlayStation",
-      "title": "Escape the Backrooms invites you to the Afterparty Update, live today",
-      "summary": "The time for celebration is over, Wanderers, now it\u2019s time for the Afterparty. Today, we\u2019re launching the Afterparty Update for Escape the Backrooms, bringing three new terrifying \u2026",
-      "url": "https://blog.playstation.com/2026/12/17/escape-the-backrooms-invites-you-to-the-afterparty-update-live-today/",
-      "date": "Dec 17",
-      "year": "2026",
-      "timestamp": "2026-12-17T12:00:55+00:00",
-      "category": "Consumer Software"
-    },
-    {
-      "company": "PlayStation",
-      "title": "Mega Man: Dual Override launches April 23 on PS5 & PS4",
-      "summary": "For nearly four decades, Mega Man has been jumping through boss doors, busting bots, and foiling Dr. Wily\u2019s evil schemes in his fight for everlasting peace. On December 17, the Blu\u2026",
-      "url": "https://blog.playstation.com/2026/12/16/mega-man-dual-override-launches-april-23-on-ps5-ps4/",
-      "date": "Dec 16",
-      "year": "2026",
-      "timestamp": "2026-12-16T22:31:16+00:00",
-      "category": "Other"
-    },
-    {
-      "company": "Google",
-      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "summary": "Today, we\u2019re announcing Gemini Live 1 and Gemini Live Duplex 1, pushing the frontier of natural, real-time audio and video conversation.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-      "date": "Dec 16",
-      "year": "2026",
-      "timestamp": "2026-12-16T20:00:00+00:00",
-      "category": "Audio"
-    },
-    {
-      "company": "Google",
-      "title": "Here\u2019s how we're helping communities and public health teams with Outbreak Resilience.",
-      "summary": "Google launches Outbreak Resilience, using Earth AI to help health teams predict disease threats and track outbreaks. Get the details.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/google-earth-ai-outbreak-resilience/",
-      "date": "Dec 16",
-      "year": "2026",
-      "timestamp": "2026-12-16T18:00:00+00:00",
-      "category": "Other"
     }
   ]
 }
