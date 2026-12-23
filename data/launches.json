@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T19:47:58.609872+00:00",
-  "count": 6,
+  "generated_at": "2026-12-23T19:26:33.556754+00:00",
+  "count": 5,
   "launches": [
     {
       "company": "Samsung",
@@ -51,16 +51,6 @@
       "year": "2026",
       "timestamp": "2026-12-21T15:00:28+00:00",
       "category": "Gaming"
-    },
-    {
-      "company": "Xbox",
-      "title": "Take on the Horde in Arcade Slay-Em-Up Outbreak Vengeance, Available Now",
-      "summary": "Welcome to your new favorite arcade extravaganza! I\u2019m Julia Wolbach, and today I\u2019m going to share covert intelligence about Outbreak Vengeance launching on XBOX Series X&#124;S and\u2026",
-      "url": "https://news.xbox.com/en-us/2026/12/18/take-on-the-horde-in-arcade-slay-em-up-outbreak-vengeance/",
-      "date": "Dec 18",
-      "year": "2026",
-      "timestamp": "2026-12-18T20:30:00+00:00",
-      "category": "Video Games"
     }
   ]
 }
