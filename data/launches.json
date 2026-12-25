@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T19:22:37.226385+00:00",
-  "count": 5,
+  "generated_at": "2026-12-25T19:10:40.890806+00:00",
+  "count": 3,
   "launches": [
     {
       "company": "Samsung",
@@ -31,26 +31,6 @@
       "year": "2026",
       "timestamp": "2026-12-22T08:00:00+00:00",
       "category": "Audio"
-    },
-    {
-      "company": "PlayStation",
-      "title": "Tagah Joins Avatar Legends: The Fighting Game on PS5",
-      "summary": "After 5,000 years, Tagah breaks free and joins Avatar Legends: The Fighting Game in Patch 5.0, out today on PlayStation 5! Meet Tagah Tagah makes his fighting game debut after his \u2026",
-      "url": "https://blog.playstation.com/2026/12/21/tagah-joins-avatar-legends-the-fighting-game-on-ps5/",
-      "date": "Dec 21",
-      "year": "2026",
-      "timestamp": "2026-12-21T17:00:40+00:00",
-      "category": "Video Games"
-    },
-    {
-      "company": "PlayStation",
-      "title": "S.T.A.L.K.E.R. 2 mods arrive on PS5, ready to install today",
-      "summary": "Today, we&#8217;re launching official mod support for S.T.A.L.K.E.R. 2: Heart of Chornobyl on PS5 through the in-game Mod Browser. You can expect: Plus, a first look at what&#8217;\u2026",
-      "url": "https://blog.playstation.com/2026/12/21/s-t-a-l-k-e-r-2-mods-arrive-on-ps5-ready-to-install-today/",
-      "date": "Dec 21",
-      "year": "2026",
-      "timestamp": "2026-12-21T15:00:28+00:00",
-      "category": "Gaming"
     }
   ]
 }
