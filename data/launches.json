@@ -1,5 +1,16 @@
 {
-  "generated_at": "2026-12-28T23:10:48.487995+00:00",
-  "count": 0,
-  "launches": []
+  "generated_at": "2026-12-29T20:36:38.869510+00:00",
+  "count": 1,
+  "launches": [
+    {
+      "company": "Google",
+      "title": "60 of our biggest announcements in 2026",
+      "summary": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "date": "Dec 29",
+      "year": "2026",
+      "timestamp": "2026-12-29T15:00:00+00:00",
+      "category": "Mobile Hardware"
+    }
+  ]
 }
